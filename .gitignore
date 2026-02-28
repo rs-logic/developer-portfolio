@@ -13,12 +13,18 @@ venv/
 *.a
 *.so
 *.dll
+.vs/
+*.vsidx
 
 # Käännös-/build-kansiot
 build/
 cmake-build-*/
 bin/
 lib/
+x64/
+Debug/
+Release/
+*.pdb
 
 # IDE / editor
 .vscode/
