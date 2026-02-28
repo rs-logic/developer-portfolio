@@ -29,8 +29,8 @@ Release/
 # IDE / editor
 .vscode/
 .idea/
-*.vcxproj*
-*.sln
+*.vcxproj.user
+*.sln.docstates
 
 # OS
 .DS_Store
