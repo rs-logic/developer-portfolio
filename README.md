@@ -1,2 +1,2 @@
 # developer-portfolio
-Personal project demonstrating modern software development practices, clean code, and version control using Git and Github.
+Statistical programming projects in Python and R: simulation, probability and data analysis, with clean code and Git version control.
